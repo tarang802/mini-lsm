@@ -1,0 +1,4 @@
+/lsmctl
+/lsmbench
+*.exe
+*.test
