@@ -198,6 +198,20 @@ func (db *DB) Compact() error {
 	return db.bgErr
 }
 
+// WaitIdle blocks until no flush or compaction is running or pending, which
+// is useful before measuring the database at rest.
+func (db *DB) WaitIdle() error {
+	db.mu.Lock()
+	defer db.mu.Unlock()
+	for !db.closed && db.bgErr == nil && (db.bgActive || db.hasBackgroundWork()) {
+		db.waitForBackground()
+	}
+	if db.bgErr == nil && db.closed {
+		return ErrClosed
+	}
+	return db.bgErr
+}
+
 func (db *DB) smallestSnapshot() uint64 {
 	s := db.lastSeq.Load()
 	for snap := range db.snapshots {
