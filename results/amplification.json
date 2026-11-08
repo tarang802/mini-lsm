@@ -1,0 +1,91 @@
+{
+  "Env": {
+    "GoVersion": "go1.27.3",
+    "OS": "windows",
+    "Arch": "amd64",
+    "CPUs": 16,
+    "Date": "2026-11-08",
+    "Scale": 1
+  },
+  "Workload": "400000 random puts over 100000 keys, 16-byte keys, 100-byte values, SyncNone",
+  "Policies": [
+    {
+      "Policy": "leveled",
+      "UserBytes": 46400000,
+      "WALBytes": 56400000,
+      "FlushBytes": 51313095,
+      "CompactionBytes": 159524206,
+      "ManifestBytes": 17285,
+      "TableBytes": 17816527,
+      "LogicalBytes": 11389576,
+      "Flushes": 66,
+      "Compactions": 45,
+      "WriteAmp": 5.7597971120689655,
+      "WriteAmpExclWAL": 4.544279870689655,
+      "SpaceAmp": 1.564283604587212,
+      "Levels": [
+        {
+          "Level": 0,
+          "Files": 2,
+          "Bytes": 1256213
+        },
+        {
+          "Level": 1,
+          "Files": 4,
+          "Bytes": 4187647
+        },
+        {
+          "Level": 2,
+          "Files": 13,
+          "Bytes": 12372667
+        }
+      ],
+      "Hit": {
+        "Gets": 20000,
+        "FilesPerGet": 3.16625,
+        "BloomSkipsPerGet": 2.14835,
+        "BlocksPerGet": 1.04905
+      },
+      "Miss": {
+        "Gets": 20000,
+        "FilesPerGet": 3.65145,
+        "BloomSkipsPerGet": 3.61815,
+        "BlocksPerGet": 0.0341
+      }
+    },
+    {
+      "Policy": "size-tiered",
+      "UserBytes": 46400000,
+      "WALBytes": 56400000,
+      "FlushBytes": 51313095,
+      "CompactionBytes": 89008331,
+      "ManifestBytes": 7078,
+      "TableBytes": 13830760,
+      "LogicalBytes": 11389576,
+      "Flushes": 66,
+      "Compactions": 21,
+      "WriteAmp": 4.239838448275862,
+      "WriteAmpExclWAL": 3.024321206896552,
+      "SpaceAmp": 1.2143349322222354,
+      "Levels": [
+        {
+          "Level": 0,
+          "Files": 3,
+          "Bytes": 13830760
+        }
+      ],
+      "Hit": {
+        "Gets": 20000,
+        "FilesPerGet": 2.8727,
+        "BloomSkipsPerGet": 1.85745,
+        "BlocksPerGet": 1.0455
+      },
+      "Miss": {
+        "Gets": 20000,
+        "FilesPerGet": 2.99925,
+        "BloomSkipsPerGet": 2.9716,
+        "BlocksPerGet": 0.0283
+      }
+    }
+  ]
+}

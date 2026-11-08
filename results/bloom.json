@@ -1,0 +1,134 @@
+{
+  "Env": {
+    "GoVersion": "go1.27.3",
+    "OS": "windows",
+    "Arch": "amd64",
+    "CPUs": 16,
+    "Date": "2026-11-08",
+    "Scale": 1
+  },
+  "Keys": 100000,
+  "Lookups": 200000,
+  "Rows": [
+    {
+      "BitsPerKey": 1,
+      "Probes": 1,
+      "Measured": 0.6317,
+      "Theory": 0.6321205588285577
+    },
+    {
+      "BitsPerKey": 2,
+      "Probes": 1,
+      "Measured": 0.39389,
+      "Theory": 0.3934693402873666
+    },
+    {
+      "BitsPerKey": 3,
+      "Probes": 2,
+      "Measured": 0.237815,
+      "Theory": 0.23676290005054274
+    },
+    {
+      "BitsPerKey": 4,
+      "Probes": 3,
+      "Measured": 0.14626,
+      "Theory": 0.14689159766038104
+    },
+    {
+      "BitsPerKey": 5,
+      "Probes": 3,
+      "Measured": 0.09165,
+      "Theory": 0.09184883923294049
+    },
+    {
+      "BitsPerKey": 6,
+      "Probes": 4,
+      "Measured": 0.05564,
+      "Theory": 0.05605667084034329
+    },
+    {
+      "BitsPerKey": 7,
+      "Probes": 5,
+      "Measured": 0.034345,
+      "Theory": 0.034657842279599324
+    },
+    {
+      "BitsPerKey": 8,
+      "Probes": 6,
+      "Measured": 0.022185,
+      "Theory": 0.02157714146321926
+    },
+    {
+      "BitsPerKey": 9,
+      "Probes": 6,
+      "Measured": 0.01342,
+      "Theory": 0.013272139955338371
+    },
+    {
+      "BitsPerKey": 10,
+      "Probes": 7,
+      "Measured": 0.00852,
+      "Theory": 0.008193722065862413
+    },
+    {
+      "BitsPerKey": 11,
+      "Probes": 8,
+      "Measured": 0.00518,
+      "Theory": 0.0050864106436271095
+    },
+    {
+      "BitsPerKey": 12,
+      "Probes": 8,
+      "Measured": 0.00293,
+      "Theory": 0.0031423503457025936
+    },
+    {
+      "BitsPerKey": 13,
+      "Probes": 9,
+      "Measured": 0.00191,
+      "Theory": 0.0019384116714478109
+    },
+    {
+      "BitsPerKey": 14,
+      "Probes": 10,
+      "Measured": 0.001235,
+      "Theory": 0.0012011660314775825
+    },
+    {
+      "BitsPerKey": 15,
+      "Probes": 10,
+      "Measured": 0.00078,
+      "Theory": 0.0007439919808233716
+    },
+    {
+      "BitsPerKey": 16,
+      "Probes": 11,
+      "Measured": 0.00038,
+      "Theory": 0.00045871073081462846
+    },
+    {
+      "BitsPerKey": 17,
+      "Probes": 12,
+      "Measured": 0.000255,
+      "Theory": 0.00028390642454267066
+    },
+    {
+      "BitsPerKey": 18,
+      "Probes": 12,
+      "Measured": 0.000135,
+      "Theory": 0.00017614969899408924
+    },
+    {
+      "BitsPerKey": 19,
+      "Probes": 13,
+      "Measured": 0.000105,
+      "Theory": 0.0001085676094180911
+    },
+    {
+      "BitsPerKey": 20,
+      "Probes": 14,
+      "Measured": 0.000095,
+      "Theory": 0.00006713708129260063
+    }
+  ]
+}

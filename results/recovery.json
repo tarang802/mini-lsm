@@ -1,0 +1,36 @@
+{
+  "Env": {
+    "GoVersion": "go1.27.3",
+    "OS": "windows",
+    "Arch": "amd64",
+    "CPUs": 16,
+    "Date": "2026-11-08",
+    "Scale": 1
+  },
+  "Rows": [
+    {
+      "WALBytes": 1049328,
+      "Records": 1008,
+      "OpenMs": 260.0148,
+      "MBPerSec": 3.848693086262542
+    },
+    {
+      "WALBytes": 4195230,
+      "Records": 4030,
+      "OpenMs": 558.1451,
+      "MBPerSec": 7.168177419128095
+    },
+    {
+      "WALBytes": 16777797,
+      "Records": 16117,
+      "OpenMs": 2134.0849,
+      "MBPerSec": 7.49761833972858
+    },
+    {
+      "WALBytes": 67109106,
+      "Records": 64466,
+      "OpenMs": 4387.4445,
+      "MBPerSec": 14.587131709400444
+    }
+  ]
+}

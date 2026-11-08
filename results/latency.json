@@ -1,0 +1,24 @@
+{
+  "Env": {
+    "GoVersion": "go1.27.3",
+    "OS": "windows",
+    "Arch": "amd64",
+    "CPUs": 16,
+    "Date": "2026-11-08",
+    "Scale": 1
+  },
+  "Keys": 200000,
+  "RangeKeys": 100,
+  "Point": {
+    "Ops": 20000,
+    "MeanUs": 206.773175,
+    "P50Us": 0,
+    "P99Us": 3958.7
+  },
+  "Range": {
+    "Ops": 2000,
+    "MeanUs": 3093.6916499999998,
+    "P50Us": 1005.4,
+    "P99Us": 33283.4
+  }
+}

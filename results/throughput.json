@@ -1,0 +1,54 @@
+{
+  "Env": {
+    "GoVersion": "go1.27.3",
+    "OS": "windows",
+    "Arch": "amd64",
+    "CPUs": 16,
+    "Date": "2026-11-08",
+    "Scale": 1
+  },
+  "Rows": [
+    {
+      "Policy": "always",
+      "Writers": 1,
+      "Writes": 2000,
+      "OpsPerSec": 130.15871625447366,
+      "WritesPerGroup": 1
+    },
+    {
+      "Policy": "always",
+      "Writers": 8,
+      "Writes": 2000,
+      "OpsPerSec": 279.569871129612,
+      "WritesPerGroup": 3.992015968063872
+    },
+    {
+      "Policy": "batch",
+      "Writers": 1,
+      "Writes": 2000,
+      "OpsPerSec": 57.667281256677775,
+      "WritesPerGroup": 1
+    },
+    {
+      "Policy": "batch",
+      "Writers": 8,
+      "Writes": 2000,
+      "OpsPerSec": 627.5897490996597,
+      "WritesPerGroup": 7.8125
+    },
+    {
+      "Policy": "none",
+      "Writers": 1,
+      "Writes": 100000,
+      "OpsPerSec": 8222.62933373679,
+      "WritesPerGroup": 1
+    },
+    {
+      "Policy": "none",
+      "Writers": 8,
+      "Writes": 100000,
+      "OpsPerSec": 11832.8129084724,
+      "WritesPerGroup": 1.1438375750643408
+    }
+  ]
+}
