@@ -24,6 +24,16 @@ jobs:
       - run: go vet ./...
       - run: go test ./...
 
+  race:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-go@v7
+        with:
+          go-version: stable
+          cache: false
+      - run: go test -race -timeout 30m ./...
+
   fuzz:
     runs-on: ubuntu-latest
     strategy:
